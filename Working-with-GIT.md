@@ -1,5 +1,5 @@
 ## Implementing New Feature
-1. Assign/create & assign github issue with the feature/bug/... to yourself
+1. Assign (or create & assign) github issue with the feature/bug/... to yourself
 2. Create new branch from `master` with title `feature/{feature-name}`
 3. Commit work into your feature branch
 4. Create pull request (if you want to continue working on the PR, prepend 'WIP: ' to the name)
