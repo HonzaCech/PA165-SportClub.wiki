@@ -6,5 +6,6 @@
 5. Ask colleagues for review
 6. Wait for approval of your PR
 7. Rebase branch onto master if there are new commits in master
-8. After **rebasing** onto master, fix conflicts and **always run tests**
+8. When **rebasing** onto master, fix conflicts and **always run tests**
+9. After rebase, **_force push_** the rebased branch to origin. The **_PR will update automatically_**
 9. Team leader merges the PR using **squash & merge** through github & **deletes** the feature branch
