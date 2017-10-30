@@ -9,3 +9,19 @@
 8. When **rebasing** onto master, fix conflicts and **always run tests**
 9. After rebase, **_force push_** the rebased branch to origin. The **_PR will update automatically_**
 9. Team leader merges the PR using **squash & merge** through github & **deletes** the feature branch
+
+### Rebase
+```
+git checkout <<your branch>>
+git rebase master
+```
+fix conflicts, then
+```
+git rebase --continue
+```
+
+### Force push the rebased branch
+```
+git checkout <<your branch>>
+git push --force
+```
