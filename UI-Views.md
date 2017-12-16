@@ -1,4 +1,4 @@
-{XYZ} denotes a screen/link to screen
+{XYZ} denotes a screen/link to screen XYZ  
 {XYZ, "/a/b/c"} where "/a/b/c" is an example route for the page
 
 
